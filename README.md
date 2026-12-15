@@ -39,6 +39,12 @@
 
 <sub>논문·학회 발표 11편 · 수상 9회 — 전체 목록은 <a href="https://ukong.dev">ukong.dev</a>에서 볼 수 있습니다.</sub>
 
+### Reading Map
+
+[![최근 읽은 논문과 공통 주제 — 전체 지식 그래프 열기](https://ukong0324.github.io/paper-knowledge-graph/graph.svg)](https://ukong0324.github.io/paper-knowledge-graph/)
+
+<sub>읽은 논문을 지식 그래프로 정리합니다. 이미지를 누르면 전체 그래프를 볼 수 있습니다.</sub>
+
 ### Stack
 
 | | |
